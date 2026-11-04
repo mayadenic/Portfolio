@@ -1,5 +1,5 @@
 body {
-  background-color: #90E0EF;
+  background-color: #33bcd4;
   font-family: "Feneon Single 14";
   font-size: 5rem;
   margin: 0;
@@ -12,7 +12,7 @@ body {
   margin: 24px auto;
   width: 1200px;
   padding: 24px;
-  background-color: #90E0EF;
+  background-color: #33bcd4;
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-column-gap: 24px;
@@ -127,7 +127,7 @@ h3 {
 }
 section p {
   font-family: "Comic Neue", cursive;
-  font-size: 40px;
+  font-size: 30px;
   color: #03045E;
   text-decoration: none;
 }
